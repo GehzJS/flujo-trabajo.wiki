@@ -1,4 +1,4 @@
 ### [Inicio](Inicio)
 ### [Instalación](Instalacion)
-###[ Contacto]( Contacto)
+### [Contacto]( Contacto)
 ### [Acerca](Acerca)
